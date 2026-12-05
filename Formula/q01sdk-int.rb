@@ -2,17 +2,17 @@
 class Q01sdkInt < Formula
   desc "Q01 Platform SDK CLI"
   homepage "https://app-int.q01.io"
-  version "1.22.3"
+  version "1.22.4"
 
   on_macos do
     on_arm do
       url "https://sdk.q01.io/q01sdk/int/#{version}/q01sdk-darwin-arm64.tar.gz"
-      sha256 "2d5768ca223a0a6e6430069c17e3c2a1a274ae8ccb53c6dcbaf52b709d2779d7"
+      sha256 "bafddad25e6c86326ffe313f51bc214240430c41f63409feb2f24ffff43d93a8"
     end
 
     on_intel do
       url "https://sdk.q01.io/q01sdk/int/#{version}/q01sdk-darwin-amd64.tar.gz"
-      sha256 "67b88016ad366dfc2e76d87bd1a94e7cfa11329fcf39cb5da320e2dd58058196"
+      sha256 "d0746dc9c55fa3b9c6c1b51802f1bd5a4e09e36e9d1731290fd587725a106377"
     end
   end
 
@@ -20,12 +20,12 @@ class Q01sdkInt < Formula
     # NOTE: no linux-arm64 build target yet — arm falls back to the amd64 binary.
     on_arm do
       url "https://sdk.q01.io/q01sdk/int/#{version}/q01sdk-linux-amd64.tar.gz"
-      sha256 "67a13f171e17db34567014f329e71e863cd620d0ca81fdd1050119bdc36fd4ff"
+      sha256 "42c7b57c9cc7d38923ea5fda5339bf794f0a2fe55d7f043162be4ae4ded62272"
     end
 
     on_intel do
       url "https://sdk.q01.io/q01sdk/int/#{version}/q01sdk-linux-amd64.tar.gz"
-      sha256 "67a13f171e17db34567014f329e71e863cd620d0ca81fdd1050119bdc36fd4ff"
+      sha256 "42c7b57c9cc7d38923ea5fda5339bf794f0a2fe55d7f043162be4ae4ded62272"
     end
   end
 
